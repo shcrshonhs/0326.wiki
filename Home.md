@@ -5,6 +5,6 @@ Welcome to the 0326 wiki!
 
 ## wiki menu
 [[여기는 첫번째]]\
-첫 번째
+첫 번째\
 [[여기는 두 번째]]\
 두 번째
