@@ -1,1 +1,2 @@
-its kind of navigation bar
+function1 \
+function2
